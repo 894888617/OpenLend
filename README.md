@@ -1,4 +1,4 @@
-# OpenLend# OpenLend
+# OpenLend
 
 OpenLend is a decentralized lending protocol inspired by Compound and Aave.
 
